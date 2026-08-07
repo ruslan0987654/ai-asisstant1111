@@ -1,0 +1,138 @@
+.recent-activity{
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.recent-activity h2{
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.recent-container{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.recent-card{
+    flex: 1;
+    min-width: 320px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: .3s;
+    border: 1px solid #ececec;
+}
+
+.recent-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}
+
+.recent-card-header{
+    margin-bottom: 20px;
+}
+
+.recent-card-header h3{
+    font-size: 22px;
+    color: #3f3d56;
+}
+
+.recent-card-body{
+    flex: 1;
+}
+
+.recent-card-body p{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.recent-card-body strong{
+    color: #7c3aed;
+}
+
+.recent-card-footer{
+    margin-top: 30px;
+}
+
+.recent-card-footer button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(90deg,#7c3aed,#5b5df5);
+    transition: .3s;
+}
+
+.recent-card-footer button:hover{
+    transform: scale(1.02);
+    opacity: .95;
+}
+.recent-header {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+
+    width: fit-content;
+    margin: 2rem auto;
+
+    text-align: left;
+}
+
+.recent-header::before {
+    content: "";
+    width: 6px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #6366f1, #8b5cf6);
+}
+
+.recent-header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.recent-header h3 {
+    font-size: 17px;
+    font-weight: 400;
+    color: #64748b;
+}
+/* @media(max-width:420px){
+    .recent-header h1{
+         font-size: 43px !important; 
+    }
+    .recent-header h3{
+        font-size: 14px;
+    }
+} */
+@media(max-width:314px){
+    .recent-header h1{
+         font-size: 29px !important; 
+    }
+    .recent-header h3{
+        font-size: 16px;
+    }
+} 
+@media(max-width:768px){
+    .recent-container{
+        flex-direction: column;
+    }
+    .recent-header h1 {
+    font-size: 35px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+}

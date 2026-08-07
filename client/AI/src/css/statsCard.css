@@ -1,0 +1,36 @@
+.stats-card{
+   transition: .3s;
+    border-radius: 50%;
+    padding: 20px;
+    box-shadow: 0 5px 12px rgba(0,0,0,.08);
+    width: 200px;
+    height: 200px;
+    display: flex;
+     justify-content: center; /* Şaquli ortalayır */
+    align-items: center;
+}
+.stats-card h3{
+    color: white;
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+.stats-card h1{
+    color: white;
+    margin-left: 2.4rem;
+}
+.stats-card.blue {
+    background: #6366f1;
+   
+}
+
+/* Interviews */
+.stats-card.red {
+    background: #8b5cf6;
+   
+}
+
+/* Code Review */
+.stats-card.green {
+    background: #a855f7;
+   
+}

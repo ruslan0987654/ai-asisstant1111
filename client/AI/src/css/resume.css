@@ -1,0 +1,24 @@
+.resume-page{
+ /*    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;  */
+    display: flex;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap !important;
+    gap: 70px;
+   
+}
+@media(max-width:768px){
+     .resume-page{
+     
+    flex-direction: column;
+     }
+}
+@media (min-width:460px ) and (max-width:768px){
+    .resume-page{
+          padding-left: 4rem;
+    padding-right: 4rem;
+    }
+}

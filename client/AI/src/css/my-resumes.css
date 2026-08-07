@@ -1,0 +1,121 @@
+.my-resumes{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:20px;
+}
+
+.my-resumes h2{
+
+    margin-bottom:25px;
+
+    color:#4F46E5;
+
+    font-size:28px;
+}
+
+.resume-card{
+
+    background:white;
+
+    border-radius:16px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    box-shadow:
+    0 4px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.resume-card:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.12);
+}
+
+.resume-card h3{
+
+    color:#4f46e5;
+
+    margin-bottom:10px;
+
+    font-size:20px;
+}
+
+.resume-card p{
+
+    color:#6b7280;
+
+    font-size:14px;
+}
+
+.resume-actions{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+}
+
+.resume-actions button{
+
+    padding:10px 16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    color:white;
+
+    transition:.3s;
+}
+
+/* View */
+
+.resume-actions button:nth-child(1){
+
+    background:#6366f1;
+}
+
+.resume-actions button:nth-child(1):hover{
+
+    background:#4f46e5;
+}
+
+/* Edit */
+
+.resume-actions button:nth-child(2){
+
+    background:#4f46e5;
+}
+
+.resume-actions button:nth-child(2):hover{
+
+    background:#4f46e5;
+}
+
+/* Delete */
+
+.resume-actions button:nth-child(3){
+
+    background:#ef4444;
+}
+
+.resume-actions button:nth-child(3):hover{
+
+    background:#dc2626;
+}

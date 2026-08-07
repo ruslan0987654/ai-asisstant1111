@@ -1,0 +1,66 @@
+aside a{
+    display: block;
+    padding: 7px;
+    border-radius: 10px;
+    transition: .3s;
+    text-decoration: none;
+    color: black;
+    border: 1px solid blueviolet;
+    font-size: 0.85rem;
+}
+aside ul{
+    display: flex;
+    margin-right: 2rem;
+    gap: 2rem;
+    
+}
+aside ul li .icon{
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+aside ul li{
+    list-style: none; 
+}
+aside a:hover{
+    background-color: #ececec;
+}
+aside a.active{
+    background-color: #2563eb;
+    color: white;
+}
+@media (min-width:768px) and (max-width:935px){
+    aside ul{
+     gap: 9px;
+    }
+    aside a{
+        font-size: 12.5px;
+    }
+}
+@media (max-width: 768px) {
+   /*  aside{
+        display: none;
+    } */
+    aside ul{
+    display: flex;
+    flex-direction: column;
+      gap:15px;
+}
+aside ul li {
+    width: 70%;
+}
+aside a{
+    border: none;
+    margin-right: 1rem;
+    font-size: 18px;
+    background: none;
+    border-radius: 0;
+  
+}
+aside a.active{
+    border-bottom: 1.7px solid blueviolet;
+   background: none;
+    color: rgb(115, 50, 165);
+
+}
+}
